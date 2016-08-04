@@ -6,4 +6,4 @@ This wiki is established to give us a space to put publicly available informatio
 
 The business process model shows the overall workflow, from the creation (or ingestion) of a feature to its approval and acceptance.
 
-[[wiki_assets/frontendflow.png]]
+[[wiki_assets/frontendflow.png]](sam-web-design-standards/assets_wiki/frontendflow.png)
