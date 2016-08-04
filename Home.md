@@ -1,6 +1,6 @@
 # Welcome!
 
-This wiki is established to give us a space to put publicly available information related to our front-end work. The reason for a separate area is that information here should be limited to topics that doesn't necessarily make sense to be anywhere else.
+This wiki is established to give us a space to put publicly available information related to our front-end work. The reason for a separate area is that information here should be limited to topics that don't necessarily make sense to be anywhere else.
 
 ## Front-end process flow
 
