@@ -12,6 +12,6 @@ The business process model shows the overall workflow, from the creation (or ing
 
 ## Tools
 
-* Wire frames are to be completed using [Balsamiq][https://balsamiq.com] as clickable prototypes.
+* Wire frames are to be completed using [[Balsamiq][https://balsamiq.com]] as clickable prototypes.
 
 
