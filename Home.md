@@ -9,3 +9,9 @@ The business process model shows the overall workflow, from the creation (or ing
 [[wiki_assets/frontendflow.png]]
 
 [View larger image](https://raw.githubusercontent.com/GSA/sam-web-design-standards/gh-pages-staging/assets_wiki/frontendflow.png)
+
+## Tools
+
+* Wire frames are to be completed using [Balsamiq][https://balsamiq.com] as clickable prototypes.
+
+
