@@ -10,7 +10,7 @@ Here is what you will want to accomplish to make this happen:
 1. Create a new folder in your email client where all the GitHub-related emails can go. (Effectively creating a GitHub-specific "inbox").
 2. Create an email rule or filter to handle notifications from GitHub.
 3. The email rule or filter recommended for this has the following attributes:
-  1. All emails from "@github.com" get moved to the folder you created in step 1.
+  1. Moves emails received from "@github.com" addresses to the folder you created in step 1.
   2. Emails where the content contains the string "@your-github-handle" should *not* be moved.
 
 This setup means when your email application receives emails it will immediately route all emails from a GitHub.com address to the specified folder - except the ones where you are mentioned specifically; thereby, leaving those in your inbox.
