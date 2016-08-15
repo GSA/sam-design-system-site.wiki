@@ -7,7 +7,7 @@ There is a way to have the best of both worlds!
 
 See instructions on setting up email rules and filters for the following:
 
-1. Mail for MacOS
+1. [Mail on MacOS](https://github.com/GSA/sam-web-design-standards/wiki/Mail-Handling-MacOS)
 2. Outlook for Windows
 3. Gmail for the web.
 

@@ -23,6 +23,8 @@
 
 Your inbox should now be free of GitHub messages - except those messages where you have been explicitly identified via "@johnnyappleseed" in the message.
 
+Now you can subscribe to any conversation on GitHub, without getting bogged down in email notifications.
+
 ## The hard way
 
 Don't select a GitHub message - and type everything in manually. :)
