@@ -11,7 +11,7 @@
 9. Select "all" from the option: If [any or all]...
 10. Select "From" from the options on the next line.
   - "contains" should automatically be chosen for you.
-  - Recommend changing "notifications@github.com" to "@github.com.
+  - Recommend changing "notifications@github.com" to "@github.com".
 11. Click the plus sign to add another rule.
 12. Select "Message content" from the dropdown.
   - Change "contains" to "does not contain".
