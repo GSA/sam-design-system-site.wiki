@@ -25,7 +25,7 @@ console.log(helloGitHub);
 ```CSS
 /**
   *
-  * This example uses CSS
+  * This example uses ```CSS
   *
 **/
 body {
