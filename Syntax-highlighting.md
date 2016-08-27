@@ -1,6 +1,6 @@
 It is possible to add [syntax highlighting to blocks of code](https://help.github.com/articles/creating-and-highlighting-code-blocks/) within comments you make.
 
-1. Three tick marks (\`\`\`) in a row are translated into `<code><pre>`.
+1. Three tick marks (\`\`\`) in a row are translated into `<code><pre>`, which means whitespace is preserved without extra HTML.
 2. Three tick marks followed by a language specifier allows GitHub Markdown to highlight the code.
 
 ```javascript
