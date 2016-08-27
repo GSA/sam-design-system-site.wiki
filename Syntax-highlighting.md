@@ -6,7 +6,7 @@ It is possible to add [syntax highlighting to blocks of code](https://help.githu
 ```javascript
 /**
   *
-  * This is an example using JavaScript
+  * This is an example using ```JavaScript
   *
 **/
 var HelloWorld = function() { }
