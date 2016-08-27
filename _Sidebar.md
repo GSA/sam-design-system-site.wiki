@@ -1,5 +1,8 @@
 ## GitHub lifehacks
 
+### [GitHub Markdown](https://guides.github.com/features/mastering-markdown/)
+- [Code blocks & highlighting](https://github.com/GSA/sam-web-design-standards/wiki/Syntax-highlighting)
+
 ### [Pull requests](https://help.github.com/articles/using-pull-requests/)
 - [Updating a pull request](https://github.com/GSA/sam-web-design-standards/wiki/Updating-a-pull-request)
 - [Viewing someone else's pull request](https://github.com/GSA/sam-web-design-standards/wiki/Viewing-someone-elses-pull-request)
