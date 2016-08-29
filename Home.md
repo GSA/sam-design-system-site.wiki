@@ -8,7 +8,7 @@ The business process model shows the overall workflow, from the creation (or ing
 
 [[wiki_assets/frontendflow.png]]
 
-[View larger image](https://raw.githubusercontent.com/GSA/sam-web-design-standards/gh-pages-staging/assets_wiki/frontendflow.png)
+[View larger image](/assets_wiki/frontendflow.png)
 
 ## Tools
 
