@@ -22,7 +22,7 @@ The front-end Git workflow follows the [Gitflow Workflow](http://nvie.com/posts/
   1. Restrict who can push to this branch: add the usernames of collaborators with "write" access who you would like to be able to merge pull requests
 1. If the repository is private, collaborators should be added to allow them to see the repository; collaborators with the ability to merge pull requests should be given "write" access and everyone else should have "read" access.
 1. If the repository is public, collaborators are not needed; however, could be helpful.
-1. Contributors should create a fork of the repository to begin suggesting changes. For details see [CONTRIBUTING.md]
+1. Contributors should create a fork of the repository to begin suggesting changes. For details see [CONTRIBUTING.md](https://github.com/GSA/sam-web-design-standards/blob/gh-pages-staging/CONTRIBUTING.md)
 
 ## Tools
 
